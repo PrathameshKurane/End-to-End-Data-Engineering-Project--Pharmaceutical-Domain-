@@ -141,7 +141,6 @@ Proposed dimensional model:
 * `fact_sales`
 * `fact_clinical_trials`
 
-
 Gold tables combine validated business data, dimension keys, relevant measures, and aggregations.
 
 Key implementation concepts:
